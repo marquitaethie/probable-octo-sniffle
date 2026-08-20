@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solstice — Event</title>
+  <meta name="description" content="Join the Solstice event before registration closes.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="Solstice — Event">
+  <meta property="og:description" content="Join the event before registration closes.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Solstice home">SOLSTICE</a>
+      <div class="status"><span></span> Registration open</div>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">LIMITED REGISTRATION</p>
+        <h1 id="hero-title">Something worth<br><em>showing up for.</em></h1>
+        <p class="subcopy">Save your place before registration closes.</p>
+      </div>
+
+      <div class="countdown-card" aria-live="polite">
+        <div class="countdown-label">REGISTRATION CLOSES IN</div>
+        <div class="timer" id="timer" role="timer" aria-label="Countdown timer">
+          <div><strong id="hours">00</strong><span>HRS</span></div>
+          <i>:</i>
+          <div><strong id="minutes">00</strong><span>MIN</span></div>
+          <i>:</i>
+          <div><strong id="seconds">00</strong><span>SEC</span></div>
+        </div>
+        <p class="timer-note" id="timerNote">Please use the button below to continue.</p>
+      </div>
+
+      <a class="cta" href="https://example.com/register" target="_blank" rel="noopener noreferrer">
+        <span>Participate in the Event</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <footer class="footer">
+      <div>© 2026 Solstice</div>
+      <nav aria-label="Legal">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="cookies.html">Cookies</a>
+      </nav>
+    </footer>
+  </main>
+
+  <div class="cookie" id="cookieBanner" role="dialog" aria-label="Cookie notice">
+    <p>We use essential cookies to keep this site working. Optional analytics cookies are off by default.</p>
+    <div class="cookie-actions">
+      <button class="cookie-btn ghost" id="cookieSettings">Settings</button>
+      <button class="cookie-btn" id="cookieAccept">Accept optional</button>
+    </div>
+  </div>
+
+  <div class="modal" id="cookieModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="cookieTitle">
+      <button class="modal-close" id="cookieClose" aria-label="Close">×</button>
+      <h2 id="cookieTitle">Cookie settings</h2>
+      <p>Essential cookies are always active. Optional analytics cookies can be enabled below.</p>
+      <label class="switch-row"><span>Essential cookies</span><input type="checkbox" checked disabled><i></i></label>
+      <label class="switch-row"><span>Analytics cookies</span><input type="checkbox" id="analyticsToggle"><i></i></label>
+      <button class="cookie-btn save" id="cookieSave">Save preferences</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
